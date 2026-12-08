@@ -1,0 +1,13 @@
+[project]
+name = "lab-08-order-states"
+version = "1.0.0"
+description = "Immutable algebraic data types and pure order-state transitions"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8.0", "mypy>=1.8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

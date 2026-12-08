@@ -1,0 +1,11 @@
+Command: pytest -q
+Result: 12 passed in 0.16s
+
+Command: mypy --config-file mypy.ini core.py loaders.py models.py main.py
+Result: Success: no issues found in 4 source files
+
+Command: ruff check .
+Result: All checks passed!
+
+Command: black --check on core.py, loaders.py, models.py, main.py, app.py, tests/test_lab07.py
+Result: all six checks passed; every file is unchanged

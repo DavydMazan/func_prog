@@ -1,0 +1,7 @@
+id,customer,total,status,city
+101,  olena kovalenko ,2400.0,paid,Lviv
+102,andrii shevchenko,5100.0,paid,Kyiv
+103,marta bondar,1800.0,pending,Odesa
+104,  ihor melnyk,3200.0,paid,Dnipro
+105,sofiia lytvyn,900.0,cancelled,Lviv
+106,yurii marchenko,2750.0,paid,Kyiv

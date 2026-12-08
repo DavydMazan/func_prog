@@ -1,0 +1,8 @@
+[
+  {"id": 101, "customer": "  olena kovalenko ", "total": 2400.0, "status": "paid", "city": "Lviv"},
+  {"id": 102, "customer": "andrii shevchenko", "total": 5100.0, "status": "paid", "city": "Kyiv"},
+  {"id": 103, "customer": "marta bondar", "total": 1800.0, "status": "pending", "city": "Odesa"},
+  {"id": 104, "customer": "  ihor melnyk", "total": 3200.0, "status": "paid", "city": "Dnipro"},
+  {"id": 105, "customer": "sofiia lytvyn", "total": 900.0, "status": "cancelled", "city": "Lviv"},
+  {"id": 106, "customer": "yurii marchenko", "total": 2750.0, "status": "paid", "city": "Kyiv"}
+]
